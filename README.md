@@ -1,8 +1,8 @@
-# NVDA Stock Price Predictor
+# NVDA Stock Forecast
 
-A time-series model that forecasts NVIDIA (NVDA) stock prices using [Prophet](https://facebook.github.io/prophet/), Meta's open-source forecasting library.
+A short Python script that forecasts NVIDIA's stock price with [Prophet](https://facebook.github.io/prophet/), Meta's forecasting library.
 
-The script pulls about 2.5 years of daily closing prices with `yfinance`, fits a Prophet model, and plots the forecast. The chart shows the historical prices, the predicted trend, and the confidence interval around future prices.
+It downloads about 2.5 years of daily closing prices, fits the model, and draws the next year with a band showing how unsure it is.
 
 ## Run it
 
@@ -11,4 +11,6 @@ pip install yfinance pandas prophet matplotlib
 python3 predict_nvda_stock.py
 ```
 
-This is a learning project, not financial advice.
+It opens two charts, prints the last five predicted days, and saves the main chart as `forecast.png`.
+
+This is a learning project, so please don't trade on it. Prophet only sees past prices and carries the recent trend forward. After a big drop, the forecast a year out can even go below zero.

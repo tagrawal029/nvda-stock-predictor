@@ -13,4 +13,4 @@ python3 predict_nvda_stock.py
 
 It opens two charts, prints the last five predicted days, and saves the main chart as `forecast.png`.
 
-This is a learning project. Prophet only sees past prices, so please don't trade on it.
+This is a learning project, so please don't trade on it. Prophet only sees past prices and carries the recent trend forward. After a big drop, the forecast a year out can even go below zero.
